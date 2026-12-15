@@ -62,4 +62,6 @@ alias ll='ls --color=auto -l'
 alias la='ls --color=auto -a'
 alias cd='z'
 
-alias nd="devenv shell"
+alias nd="nix develop --extra-experimental-features nix-command --extra-experimental-features flakes -c zsh"
+alias j="just"
+alias jf="just format"
